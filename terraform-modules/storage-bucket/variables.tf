@@ -1,39 +1,39 @@
-varible "name" {
+variable "name" {
     description = "bucket Name"
     type = string
 }
 
-varible "location" {
+variable "location" {
     type = string
 }
 
-varible "bindings" {
+variable "bindings" {
     type = any
     default = {
     }
 }
 
-varible "project_id" {
+variable "project_id" {
     type = string
 }
 
-varible "use_random_suffix" {
+variable "use_random_suffix" {
     default = true
 }
 
-varible "uniform_bucket_level_access" {
+variable "uniform_bucket_level_access" {
     default = false
 }
 
-varible "cors" {
+variable "cors" {
     default = {}
 }
 
-varible "lifecycle_rule" {
+variable "lifecycle_rule" {
     default = []
 }
 
-varible "purpose" {
+variable "purpose" {
     default = "test"
 }
 
@@ -41,4 +41,20 @@ variable "organization_labels" {
     type = object({
         purpose = string
     })
+}
+
+variable "environment" {
+    type = string
+    default = "dev"
+}
+
+variable "gcp_project_name" {
+    type = string
+    default = "dev"
+}
+
+
+variable "force_destroy" {
+    type = bool
+    default = false
 }
