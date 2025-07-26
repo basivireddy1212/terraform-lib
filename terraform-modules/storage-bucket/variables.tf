@@ -7,12 +7,6 @@ variable "location" {
     type = string
 }
 
-variable "bindings" {
-    type = any
-    default = {
-    }
-}
-
 variable "project_id" {
     type = string
 }
